@@ -6,9 +6,9 @@ const config = {
     description: '',
     parent: 'game-container',
     width: 1280,
-    height: 720,
+    height: 1024,
     backgroundColor: '#000000',
-    pixelArt: false,
+    pixelArt: true,
     scene: [
         Start
     ],
