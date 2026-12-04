@@ -17,7 +17,7 @@ const config = {
         arcade: {
              gravity: {
               x: 0,
-              y: 25           
+              y: 980           
           },
           debug: true
         }
