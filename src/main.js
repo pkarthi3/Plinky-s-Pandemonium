@@ -1,4 +1,5 @@
 import { Start } from './scenes/Start.js';
+import { TestLevel } from './scenes/testLevel.js';
 
 const config = {
     type: Phaser.AUTO,
@@ -10,7 +11,7 @@ const config = {
     backgroundColor: '#000000',
     pixelArt: true,
     scene: [
-        Start
+        TestLevel
     ],
     physics: {
         default: 'arcade',

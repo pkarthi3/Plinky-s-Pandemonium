@@ -14,19 +14,39 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         this.body.setMaxVelocityY(1500);
         this.body.setCollideWorldBounds(true);
         this.body.setBounce(0.85);
-        this.body.setCircle(3);
+        this.body.setCircle(8);
 
         // Player Variables
-        this.readyToDrop = false;
+        this.readyToDrop = true;
         this.ballsLeft = 0;
         this.score = 0;
         this.buffs = [];
+        this.body.setAllowGravity(false);  
 
         // Score Variables
 
         // Input Declarations
-
+        this.pointer = this.scene.input.activePointer;
+        //this.scene.input.on('pointermove', pointer => {this.x = pointer.x;});
         // Particle Generation
+    }
+
+
+    dropBall() {
+        if (this.pointer.leftButtonDown()) {
+            this.body.setAllowGravity(true);
+            this.readyToDrop = false;
+        }
+        if (this.readyToDrop) {
+            this.x = this.pointer.x
+        }
+    }
+
+
+    preUpdate() {
+        this.dropBall()
+        if (this.body.velocity.y < 0)
+            console.log(this.body.velocity);
     }
 }
 
