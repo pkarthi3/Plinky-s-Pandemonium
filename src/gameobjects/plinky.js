@@ -1,7 +1,7 @@
 export class Plinky extends Phaser.GameObjects.Sprite {
 
 
-    constructor (scene, x, y, texture, frame) {
+    constructor (scene, x, y, ballCount, texture, frame) {
 
         // Initialization
         super(scene, x, y, texture, frame);
@@ -13,40 +13,57 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         // Physics
         this.body.setMaxVelocityY(1500);
         this.body.setCollideWorldBounds(true);
-        this.body.setBounce(0.85);
+        this.body.setBounce(0.65);
         this.body.setCircle(8);
+        this.spriteSize = 32;
 
         // Player Variables
         this.readyToDrop = true;
-        this.ballsLeft = 0;
+        this.ballsLeft = ballCount - 1;
         this.score = 0;
         this.buffs = [];
+        this.debuffs = [];
         this.body.setAllowGravity(false);  
 
         // Score Variables
 
         // Input Declarations
         this.pointer = this.scene.input.activePointer;
-        //this.scene.input.on('pointermove', pointer => {this.x = pointer.x;});
+        
         // Particle Generation
     }
 
 
     dropBall() {
-        if (this.pointer.leftButtonDown()) {
+        if (this.pointer.leftButtonDown() && (this.pointer.x > 256 && this.pointer.x < 1024 )) {
             this.body.setAllowGravity(true);
             this.readyToDrop = false;
         }
-        if (this.readyToDrop) {
+        if (this.readyToDrop && (this.pointer.x > 256 + this.spriteSize && this.pointer.x < 1024 - this.spriteSize)) {
             this.x = this.pointer.x
         }
     }
 
+    reloadBall() {
+        if (this.y > 1024 + 32 && this.ballsLeft > 0) {
+            this.ballsLeft--;
+            this.body.setAllowGravity(false).setVelocity(0, 0);
+            this.setPosition(this.pointer.x, 40);
+            this.readyToDrop = true;
+        } else if (this.y > 1024 + 32 && this.ballsLeft <= 0) {
+            this.scene.gameOver();
+        }
+
+    }
 
     preUpdate() {
-        this.dropBall()
+        this.dropBall();
+        this.reloadBall();
+        /*
         if (this.body.velocity.y < 0)
             console.log(this.body.velocity);
+        */
+        console.log(this.score);
     }
 }
 
