@@ -40,9 +40,15 @@ export class TestLevel extends Phaser.Scene {
         var tileset = this.map.addTilesetImage('resized_tp', 'tilemap');
         this.map.createLayer("Sky", tileset, 0, 0);
 
+        // Adding UI.
+        this.scene.launch('LevelUI', {level: 'testLevel'});
+
         // Adding player.
         this.player = new Plinky(this, 430, 40, 5, 'plinky');
         this.playerGroup = this.add.group("circlePlatformGroup").add(this.player);
+
+        // Item variables. Used for any item that may affect this scene directly.
+
 
         // Adding angled platforms.
         this.angledPlatformGroup = this.add.group("angledPlatformGroup");
