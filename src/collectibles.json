@@ -1,0 +1,34 @@
+{
+    "gold": {
+        "sprite": "gold",
+        "value": 10
+    },
+    "platinum": {
+        "sprite": "platinum",
+        "value": 25
+    },
+    "diamond": {
+        "sprite": "diamond",
+        "value": 50
+    },
+    "big gold": {
+        "sprite": "bigGold",
+        "value": 100
+    },
+    "big platinum": {
+        "sprite": "bigPlatinum",
+        "value": 250
+    },
+    "big diamond": {
+        "sprite": "bigDiamond",
+        "value": 500
+    },
+    "emerald": {
+        "sprite": "emerald",
+        "value": 1000
+    }, 
+    "heart": {
+        "sprite": "heart",
+        "value": 0
+    }
+}
