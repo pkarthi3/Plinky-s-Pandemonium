@@ -137,23 +137,23 @@
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 429, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 1170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
@@ -185,12 +185,6 @@
                  "id":52,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -204,12 +198,6 @@
                  "id":54,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -223,12 +211,6 @@
                  "id":55,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -237,17 +219,11 @@
                  "y":576
                 }, 
                 {
-                 "gid":469,
+                 "gid":871,
                  "height":32,
                  "id":61,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -272,12 +248,6 @@
                  "id":56,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -291,12 +261,6 @@
                  "id":57,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -310,12 +274,6 @@
                  "id":58,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -329,12 +287,6 @@
                  "id":59,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -354,17 +306,11 @@
          "name":"spinners",
          "objects":[
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":68,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -373,17 +319,11 @@
                  "y":256
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":69,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -392,17 +332,11 @@
                  "y":256
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":70,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -411,17 +345,11 @@
                  "y":256
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":71,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -430,17 +358,11 @@
                  "y":256
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":73,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -449,17 +371,11 @@
                  "y":256
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":74,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -468,17 +384,11 @@
                  "y":256
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":81,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -487,17 +397,11 @@
                  "y":640
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":82,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -506,17 +410,11 @@
                  "y":640
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":83,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -525,17 +423,11 @@
                  "y":640
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":84,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -544,17 +436,11 @@
                  "y":640
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":85,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -563,17 +449,11 @@
                  "y":640
                 }, 
                 {
-                 "gid":770,
+                 "gid":1173,
                  "height":32,
                  "id":86,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -598,12 +478,6 @@
                  "id":87,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -617,12 +491,6 @@
                  "id":88,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -636,12 +504,6 @@
                  "id":89,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -655,12 +517,6 @@
                  "id":90,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -674,12 +530,6 @@
                  "id":91,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -693,12 +543,6 @@
                  "id":92,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -712,12 +556,6 @@
                  "id":93,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -731,12 +569,6 @@
                  "id":94,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -750,12 +582,6 @@
                  "id":95,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -769,12 +595,6 @@
                  "id":96,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -788,12 +608,6 @@
                  "id":118,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -807,12 +621,6 @@
                  "id":119,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -826,12 +634,6 @@
                  "id":120,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -845,12 +647,6 @@
                  "id":121,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -864,12 +660,6 @@
                  "id":122,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -883,12 +673,6 @@
                  "id":123,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -902,12 +686,6 @@
                  "id":124,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -921,12 +699,6 @@
                  "id":125,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -940,12 +712,6 @@
                  "id":126,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -959,12 +725,6 @@
                  "id":127,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":-30,
                  "type":"",
                  "visible":true,
@@ -978,12 +738,6 @@
                  "id":128,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -997,12 +751,6 @@
                  "id":129,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1016,12 +764,6 @@
                  "id":130,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1035,12 +777,6 @@
                  "id":131,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1054,12 +790,6 @@
                  "id":132,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1073,12 +803,6 @@
                  "id":133,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1092,12 +816,6 @@
                  "id":134,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1111,12 +829,6 @@
                  "id":135,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1130,12 +842,6 @@
                  "id":136,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1149,12 +855,6 @@
                  "id":137,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":30,
                  "type":"",
                  "visible":true,
@@ -1198,9 +898,9 @@
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
             0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 413, 0, 0, 413, 0, 0, 0, 413, 0, 0, 0, 413, 0, 0, 0, 413, 0, 0, 413, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 433, 0, 0, 433, 0, 0, 0, 433, 0, 0, 0, 433, 0, 0, 0, 433, 0, 0, 433, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 813, 0, 0, 813, 0, 0, 0, 813, 0, 0, 0, 813, 0, 0, 0, 813, 0, 0, 813, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 833, 0, 0, 833, 0, 0, 0, 833, 0, 0, 0, 833, 0, 0, 0, 833, 0, 0, 833, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 833, 0, 0, 833, 0, 0, 0, 833, 0, 0, 0, 833, 0, 0, 0, 833, 0, 0, 833, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
          "height":32,
          "id":4,
          "name":"scoring areas",
@@ -1222,12 +922,6 @@
                  "id":138,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1241,12 +935,6 @@
                  "id":140,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1260,12 +948,6 @@
                  "id":141,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1279,12 +961,6 @@
                  "id":142,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1298,12 +974,6 @@
                  "id":143,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1317,12 +987,6 @@
                  "id":144,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1336,12 +1000,6 @@
                  "id":145,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1355,12 +1013,6 @@
                  "id":146,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1374,12 +1026,6 @@
                  "id":147,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1393,12 +1039,6 @@
                  "id":148,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1412,12 +1052,6 @@
                  "id":149,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1431,12 +1065,6 @@
                  "id":150,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1450,12 +1078,6 @@
                  "id":151,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1469,12 +1091,6 @@
                  "id":152,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1488,12 +1104,6 @@
                  "id":153,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1507,12 +1117,6 @@
                  "id":155,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1526,12 +1130,6 @@
                  "id":156,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1545,12 +1143,6 @@
                  "id":157,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1564,12 +1156,6 @@
                  "id":158,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1583,12 +1169,6 @@
                  "id":159,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1602,12 +1182,6 @@
                  "id":160,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big platinum"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1621,12 +1195,6 @@
                  "id":161,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"heart"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1640,12 +1208,6 @@
                  "id":162,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big diamond"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1659,12 +1221,6 @@
                  "id":163,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1678,12 +1234,6 @@
                  "id":164,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1697,12 +1247,6 @@
                  "id":165,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1716,12 +1260,6 @@
                  "id":166,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1735,12 +1273,6 @@
                  "id":167,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"emerald"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1754,12 +1286,6 @@
                  "id":168,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1773,12 +1299,6 @@
                  "id":169,
                  "name":"",
                  "opacity":1,
-                 "properties":[
-                        {
-                         "name":"type",
-                         "type":"string",
-                         "value":"big gold"
-                        }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -1800,12 +1320,43 @@
  "tileheight":32,
  "tilesets":[
         {
+         "columns":20,
          "firstgid":1,
-         "source":"..\/resized_tp.tsx"
+         "image":"..\/..\/..\/Downloads\/resized_tp_transparent\/resized_tp.png",
+         "imageheight":640,
+         "imagewidth":640,
+         "margin":0,
+         "name":"resized_tp",
+         "spacing":0,
+         "tilecount":400,
+         "tileheight":32,
+         "tilewidth":32
         }, 
         {
+         "columns":20,
          "firstgid":401,
-         "source":"..\/resized_tp_transparent.tsx"
+         "image":"..\/..\/..\/Downloads\/resized_tp_transparent\/resized_tp_transparent.png",
+         "imageheight":640,
+         "imagewidth":640,
+         "margin":0,
+         "name":"resized_tp_transparent",
+         "spacing":0,
+         "tilecount":400,
+         "tileheight":32,
+         "tilewidth":32
+        }, 
+        {
+         "columns":20,
+         "firstgid":801,
+         "image":"..\/..\/..\/Downloads\/resized_tp_transparent\/resized_tp_transparent.png",
+         "imageheight":640,
+         "imagewidth":640,
+         "margin":0,
+         "name":"resized_tp_transparent",
+         "spacing":0,
+         "tilecount":400,
+         "tileheight":32,
+         "tilewidth":32
         }],
  "tilewidth":32,
  "type":"map",
