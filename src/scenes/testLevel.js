@@ -44,11 +44,16 @@ export class TestLevel extends Phaser.Scene {
         this.scene.launch('LevelUI', {level: 'testLevel'});
 
         // Adding player.
-        this.player = new Plinky(this, 430, 40, 5, 'plinky');
+        this.player = new Plinky(this, 430, 40, 5, 'plinky', 0);
         this.playerGroup = this.add.group("circlePlatformGroup").add(this.player);
 
-        // Item variables. Used for any item that may affect this scene directly.
+        // Item list variables.
+        this.buffs = ['Loaded', 'Rubber Ball', 'Greedy Hands'];
+        this.debuffs = [];
 
+        // Item variables.
+        this.doubleTimeOn = false;
+        this.greedyHandsOn = false;
 
         // Adding angled platforms.
         this.angledPlatformGroup = this.add.group("angledPlatformGroup");
@@ -139,9 +144,51 @@ export class TestLevel extends Phaser.Scene {
             c.destroy()
         }).overlapOnly = true;
 
+    // Activates Items
+    this.applyItems();
     }
 
 
+    applyItems() {
+        for (var b of this.buffs) {
+            switch(b) {
+                case 'Loaded': // Increases ball count by 2
+                    this.player.ballsLeft += 2;
+                    break;
+                case 'Rubber Ball': // Increase the ball's bounciness
+                    this.player.body.setBounce(0.85);
+                    break;
+                case 'Greedy Hands': // Ball pickup size becomes bigger (not hitbox size)
+                    this.greedHitbox = this.add.sprite(0, 0, 'plinky', 0).body.setCircle(16);
+                    
+                    this.greedyHandsOn = true;
+                    break;
+                case 'Double Time': // Periodically, the collectible points will change in a state that grants 2x their value when collected. 
+                    this.doubleTimeOn = true;
+                    break;
+                default:
+                    break;
+            }
+        }
+        for (var d in this.debuffs) {
+            switch(d) {
+                case 'gege':
+                    break;
+                default:
+                    break;
+            }
+        }
+    }
+
+
+    activateItems() {
+        if (this.greedyHandsOn) {
+            this.greedHitbox.setPosition(this.player.x, this.player.y);
+        }
+        if (this.doubleTimeOn){
+
+        }
+    }
 
     gameOver() {
         this.player.destroy();
@@ -149,6 +196,7 @@ export class TestLevel extends Phaser.Scene {
     }
 
     update() {
+        this.activateItems();
     }
 
 }

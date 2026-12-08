@@ -1,7 +1,6 @@
 export class Plinky extends Phaser.GameObjects.Sprite {
 
-
-    constructor (scene, x, y, ballCount, texture, frame) {
+    constructor (scene, x, y, ballCount, texture, frame, buffs, debuffs) {
 
         // Initialization
         super(scene, x, y, texture, frame);
@@ -21,11 +20,9 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         this.readyToDrop = true;
         this.ballsLeft = ballCount - 1;
         this.score = 0;
-        this.buffs = ['Loaded'];
-        this.debuffs = [];
+        this.buffs = buffs;
+        this.debuffs = debuffs;
         this.body.setAllowGravity(false);  
-
-        this.applyItems();
 
         // Score Variables
 
@@ -62,27 +59,6 @@ export class Plinky extends Phaser.GameObjects.Sprite {
     }
 
 
-
-    applyItems() {
-        for (var b of this.buffs) {
-            switch(b) {
-                case 'Loaded': // Increases ball count by 2
-                    this.ballsLeft += 2;
-                    break;
-                default:
-                    break;
-            }
-        }
-        for (var d in this.debuffs) {
-            switch(d) {
-                case 'gege':
-                    break;
-                default:
-                    break;
-            }
-        }
-    }
-
     preUpdate() {
         this.dropBall();
         this.reloadBall();
@@ -93,27 +69,3 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         console.log(this.ballsLeft);
     }
 }
-
-
-/*
-this.ball = this.physics.add.sprite(600, 80, 'planet9');
-        this.ball.setDisplaySize(60,60);
-        var radius = this.ball.width / 2-100;
-        this.ball.body.setCircle(radius);
-        this.ball.body.setOffset(100, 100);
-        this.ball.body.setBounce(0.85);
-        this.detractors = this.add.group();
-        this.physics.add.collider(obstacles, this.ball, (o,b) => { this.time.delayedCall(500, () => { 
-            var ball1 = this.physics.add.sprite(o.x, o.y, 'planet9');
-            ball1.setDisplaySize(50,50);
-            var radius = ball1.width / 2-100;
-            ball1.body.setCircle(radius);
-            ball1.body.setOffset(100, 100);
-            ball1.body.setBounce(1.01);
-            ball1.setCollideWorldBounds(true);
-            this.detractors.add(ball1);});
-            o.destroy(); });
-        this.physics.add.collider(obstacles, this.detractors);
-        this.physics.add.collider(this.ball, this.detractors);
-        this.physics.add.collider(this.detractors, this.detractors);
-        */
