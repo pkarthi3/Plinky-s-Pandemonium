@@ -20,8 +20,6 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         this.readyToDrop = true;
         this.ballsLeft = ballCount - 1;
         this.score = 0;
-        this.buffs = buffs;
-        this.debuffs = debuffs;
         this.body.setAllowGravity(false);  
 
         // Score Variables
@@ -36,7 +34,7 @@ export class Plinky extends Phaser.GameObjects.Sprite {
     // Lets the player move the ball with their mouse and drop it by clicking LMB.
     dropBall() {
         // Ball gets affected by gravity once the player clicks, making it seem like they dropped it.
-        if (this.pointer.leftButtonDown() && (this.pointer.x > 256 && this.pointer.x < 1024 )) {
+        if (this.readyToDrop && this.pointer.leftButtonDown() && (this.pointer.x > 256 && this.pointer.x < 1024 )) {
             this.body.setAllowGravity(true);
             this.readyToDrop = false;
         }
@@ -47,21 +45,25 @@ export class Plinky extends Phaser.GameObjects.Sprite {
     }
 
     reloadBall() {
-        if (this.y > 1024 + 32 && this.ballsLeft > 0) {
-            this.ballsLeft--;
-            this.body.setAllowGravity(false).setVelocity(0, 0);
-            this.setPosition(this.pointer.x, 40);
-            this.readyToDrop = true;
-        } else if (this.y > 1024 + 32 && this.ballsLeft <= 0) {
-            this.scene.gameOver();
-        }
-
+        this.body.stop().setAllowGravity(false);
+        this.scene.deathZoneCollider.active = false;
+        this.scene.spikeCollider.active = false;
+        this.scene.time.delayedCall(1000, () => {
+            if (this.ballsLeft > 0) {
+                this.ballsLeft--;
+                this.setPosition(this.pointer.x, 40);
+                this.scene.deathZoneCollider.active = true;
+                this.scene.spikeCollider.active = true;
+                this.readyToDrop = true;
+            } else if (this.ballsLeft <= 0) {
+                this.scene.gameOver();
+            }
+    });
     }
 
 
     preUpdate() {
         this.dropBall();
-        this.reloadBall();
         /*
         if (this.body.velocity.y < 0)
             console.log(this.body.velocity);
