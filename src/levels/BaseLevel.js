@@ -33,6 +33,7 @@ export class Level extends Phaser.Scene {
         this.load.image('emerald', 'assets/tile_0102.png');
         this.load.image('heart', 'assets/tile_0041.png');
         
+        this.load.image('pin', 'assets/tile_0369.png');
         this.load.image('spinner', 'assets/tile_0372.png');
         this.load.image('platform1', 'assets/tile_0105.png');
         this.load.image('breakablePeg', 'assets/tile_0070.png');
@@ -54,18 +55,26 @@ export class Level extends Phaser.Scene {
         this.background = this.map.createLayer('background', tilemap, 0, 0);
         this.dividers = this.map.createLayer('scoring areas', tilemap_transparent, 0, 0);
         this.dividers.setCollisionBetween(1, 2000);
-        this.pins = this.map.createLayer('obstacles', tilemap_transparent, 0, 0);
-        this.pins.setCollisionBetween(1, 2000);
-        this.items = this.physics.add.staticGroup();
+        this.pinsGroup = this.add.group('pinGroup');
+        let obj = this.map.getObjectLayer('pins');
+        if (obj) {
+            for (let p of obj.objects) {
+            var pin = this.physics.add.staticSprite(p.x + 16, p.y - 16, 'pin');
+            pin.setScale(2);
+            pin.body.setCircle(pin.width).setOffset(-8,-8);
+            this.pinsGroup.add(pin);
+        }
+        }
+        this.collectibleGroup = this.add.group('collectibleGroup');
         let objects = this.map.getObjectLayer('collectibles');
         for (let obj of objects.objects) {
             let objType = obj.properties[0].value;
-            let item = this.physics.add.sprite(obj.x + 16, obj.y - 16, this.collectibles[objType].sprite);
-            item.setScale(2).refreshBody();
-            item.body.setAllowGravity(false).setImmovable();
+            let item = this.physics.add.staticSprite(obj.x + 16, obj.y - 16, this.collectibles[objType].sprite);
+            item.setScale(2);
+            item.body.setCircle(item.width/4).setOffset(4, 4);
             item.type = objType;
             item.value = this.collectibles[objType].value;
-            this.items.add(item);
+            this.collectibleGroup.add(item);
         }
         this.plinky = new Plinky(this, 640, 50);
         this.plinky.body.setDirectControl(true);
@@ -75,13 +84,37 @@ export class Level extends Phaser.Scene {
             this.plinky.x = this.pointer.x;
         }});
         this.plinky.on('pointerdown', ()=> {this.plinky.body.setDirectControl(false); this.ballsLeft--;});
-        this.physics.add.collider(this.pins, this.plinky);
+        this.physics.add.collider(this.pinsGroup, this.plinky);
         this.physics.add.collider(this.dividers, this.plinky);
+        this.scoreText = this.add.text(0, 0, "Score: " + this.plinky.score);
+        this.ballsText = this.add.text(0, 25, "Balls left: " + this.ballsLeft);
+        this.resultText = this.add.text(0, 50, "");
 
     }
 
 
     update(){
+        this.physics.world.overlap(this.plinky, this.collectibleGroup, (p, c) => {
+            c.destroy(true); 
+            p.score += c.value;
+            if (c.type == 'heart') {
+                this.ballsLeft++;
+            }
+        });
+        if (this.plinky.y > 1024) {
+            if (this.ballsLeft > 0){
+                this.plinky.x = 640;
+                this.plinky.y = 50;
+                this.plinky.body.setDirectControl(true);
+            }
+            else {
+                this.resultText.text = (this.plinky.score >= this.targetScore) ? "you're winner :)" : "man you kinda suck at this";
+            }
+        }
+
         
+        this.scoreText.text = "Score: " + this.plinky.score;
+        this.ballsText.text = "Balls left: " + this.ballsLeft;
+
     }
 }

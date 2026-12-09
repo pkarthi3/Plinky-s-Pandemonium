@@ -6,7 +6,7 @@ export class Plinky extends Phaser.GameObjects.Sprite {
     scene.add.existing(this);
     scene.physics.add.existing(this);
     this.body.setCircle(radius);
-    this.body.setBounce(1);
+    this.body.setBounce(0.85);
     this.score = 0;
     }
 
