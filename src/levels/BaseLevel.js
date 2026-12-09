@@ -71,7 +71,7 @@ export class Level extends Phaser.Scene {
             let objType = obj.properties[0].value;
             let item = this.physics.add.staticSprite(obj.x + 16, obj.y - 16, this.collectibles[objType].sprite);
             item.setScale(2);
-            item.body.setCircle(item.width/4).setOffset(4, 4);
+            item.body.setCircle(item.width/2);
             item.type = objType;
             item.value = this.collectibles[objType].value;
             this.collectibleGroup.add(item);
