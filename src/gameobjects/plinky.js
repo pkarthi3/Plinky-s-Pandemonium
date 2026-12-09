@@ -12,7 +12,7 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         // Physics
         this.body.setMaxVelocityY(1500);
         this.body.setCollideWorldBounds(true);
-        this.body.setBounce(0.65);
+        this.body.setBounce(0.85);
         this.body.setCircle(8);
         this.spriteSize = 32;
 

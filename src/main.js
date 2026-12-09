@@ -21,7 +21,7 @@ const config = {
               x: 0,
               y: 800          
           },
-          debug: true
+          debug: false
         }
     },
     scale: {

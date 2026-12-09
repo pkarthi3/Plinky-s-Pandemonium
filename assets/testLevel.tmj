@@ -40,7 +40,7 @@
          "name":"Background",
          "opacity":1,
          "type":"tilelayer",
-         "visible":false,
+         "visible":true,
          "width":24,
          "x":0,
          "y":0
@@ -503,7 +503,7 @@
         {
          "columns":20,
          "firstgid":801,
-         "image":"kenney_1-bit-platformer-pack\/Tilemap\/resized_tp_transparent.png",
+         "image":"resized_tp_transparent.png",
          "imageheight":640,
          "imagewidth":640,
          "margin":0,

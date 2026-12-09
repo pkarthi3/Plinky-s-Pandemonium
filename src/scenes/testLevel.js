@@ -9,7 +9,7 @@ export class TestLevel extends Phaser.Scene {
     preload() {
         // Tileset map preloads.
         this.load.image('tilemap', 'assets/resized_tp.png');
-        this.load.tilemapTiledJSON('levelMap', 'assets/testLevel.tmj');
+        this.load.tilemapTiledJSON('levelMap', 'assets/levels/testLevel.tmj');
 
         // Entity sprite preloads.
         this.load.image('plinky', 'assets/entities/plinky.png');
@@ -28,6 +28,9 @@ export class TestLevel extends Phaser.Scene {
         this.load.image('platinum', 'assets/collectibles/platinum.png');
         this.load.image('diamond', 'assets/collectibles/diamond.png');
         this.load.image('emerald', 'assets/collectibles/emerald.png');
+        this.load.image('bigGold', 'assets/collectibles/goldBig.png');
+        this.load.image('bigPlatinum', 'assets/collectibles/platinumBig.png');
+        this.load.image('bigDiamond', 'assets/collectibles/diamondBig.png');
 
         // Audio preloads.
 
@@ -52,7 +55,7 @@ export class TestLevel extends Phaser.Scene {
         this.playerGroup = this.add.group("circlePlatformGroup").add(this.player);
 
         // Item list variables.
-        this.buffs = ['Loaded', /*'Rubber Ball',*/ 'Magnetize', 'Double Time'];
+        this.buffs = ['Loaded', /*'Rubber Ball',*/ /*'Magnetize'*/, 'Double Time'];
         this.debuffs = [];
 
         // Item variables.
@@ -194,16 +197,68 @@ export class TestLevel extends Phaser.Scene {
                 case 'Double Time': // Periodically, the collectible points will change in a state that grants 2x their value when collected. 
                     this.doubleTimeOn = true;
                     break;
-                default:
+
+                case 'Tough Guy': // The ball will withstand one hit from a hazard and gain invincibility frames.
+                    this.doubleTimeOn = true;
+                    break;
+
+                case 'Mitosis': // Collecting enough points will split the ball into two.
+                    this.doubleTimeOn = true;
+                    break;
+
+                case 'Comet': // Gain a bonus ball where you become giant and destroy any path in the way.
+                    this.doubleTimeOn = true;
+                    break;
+
+                case 'Lucky Landings': // Bonus points from holes will be doubled.
+                    break;
+                case 'Explosive Bag': // If a ball earns enough points, it will explode, collecting nearby collectibles and destroying any obstacles. The ball will survive.
+                    break;
+                case 'Second Chances': // If a player fails a level, they will be given a second chance. Lasts only once.
+                    break;
+                case 'Don\'t Deal with the Devil': // Negates the paired debuff.
+                    break;
+                case 'Last Stand': // Your last ball will gain 3x points.
+                    break;
+                case 'Lightweight': // Gravity is lowered.
+                    break;
+                case 'Investment': // Does nothing, but gives you two random buffs if you clear the next level.
                     break;
             }
         }
         for (var d in this.debuffs) {
             switch(d) {
-                case 'gege':
+                case 'Deprecate': // Points will lose their value over time. Resets every ball drop.
                     break;
-                default:
+                case 'Economic Crisis': // The points threshold will raised.
                     break;
+                case 'Broke': // -1 Ball.
+                    break;
+                case 'Programming Error': // Hides the HUD.
+                    break;
+                case 'Immortal Snail': // One new enemy spawns. This enemy will slowly follow the ball each time it drops and stays in position until the next one is dropped.
+                    break;
+                case 'Skill Check': // Removes the bonus pits with the lowest scores.
+                    break;
+                case 'Tiny Ball': // Shrinks the ball size.
+                    break;
+                case 'Heart Breaker': // Hearts will no longer spawn in.
+                    break;
+                case 'Nuh-uh': // Disables a random buff each level.
+                    break;
+                case 'Stalemate': // Every ball that gets dropped has their bounciness decreased.
+                    break;
+                case 'Rotten Egg': // A random ball will lower the score instead of raising it.
+                    break;
+                case 'Blind Shots': // For the first half of the shots, the map will be covered by darkness.
+                    break;
+                case 'Heavyweight': // Gravity is increased.
+                    break;
+                case 'Monster Rampage': // More monsters will spawn each level.
+                    break;
+                case 'Death\'s Deal': // 50/50 chance to crash the game.
+                    break;
+
             }
         }
     }
