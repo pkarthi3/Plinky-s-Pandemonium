@@ -19,8 +19,19 @@ export class LevelUI extends Phaser.Scene {
         this.scoreText = this.add.text(25, 25, "Score: " + this.level.plinky.score + "/" + this.level.targetScore, {fontSize: 30, wordWrap: {width: 200}});
         this.plinkyIcon = this.add.image(50, 100, 'plinky_icon').setScale(3);
         this.ballsText = this.add.text(90, 100, "x " + this.level.ballsLeft, {fontSize: 30});
+        this.levelText = this.add.text(25, 150, "Level: " + this.level.level, {fontSize: 30});
         this.add.text(1100, 450, 'Buffs', {fontSize: 30});
+        for (let buff of this.registry.get('buffs')){
+            let i = 0;
+            this.add.text(1100, 100 + i, buff);
+            i++;
+        }
         this.add.text(1085, 540, 'Debuffs', {fontSize: 30});
+        for (let debuff of this.registry.get('debuffs')){
+            let i = 0;
+            this.add.text(1100, 590 + i, debuff);
+            i++;
+        }
         // to do: add buff/debuff icons for the buffs/debuffs that the player currently has
     }
     update(){

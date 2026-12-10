@@ -5,6 +5,16 @@ export class Level extends Phaser.Scene {
     constructor() {
         super('Level');
     }
+
+    init() {
+        this.level = this.registry.get('level') || 1;
+        this.buffs = this.registry.get('buffs');
+        this.debuffs = this.registry.get('debuffs');
+        if (!this.buffs && !this.debuffs) {
+            this.registry.set('buffs', []);
+            this.registry.set('debuffs', []);
+        }
+    }
     preload(){
         this.load.image('tilemap', 'assets/resized_tp.png');
         this.load.image('tilemap_transparent', 'assets/resized_tp_transparent.png');
@@ -42,8 +52,7 @@ export class Level extends Phaser.Scene {
         this.pointer = this.input.activePointer;
         this.levels = this.cache.json.get('levels');
         this.collectibles = this.cache.json.get('collectibles');
-
-        this.level = 5;
+        
         this.targetScore = this.levels[this.level-1].targetScore;
         this.totalBalls = this.levels[this.level-1].balls;
         this.ballsLeft = this.totalBalls;
@@ -54,7 +63,7 @@ export class Level extends Phaser.Scene {
         this.background = this.map.createLayer('background', tilemap, 0, 0);
         this.dividers = this.map.createLayer('scoring areas', tilemap_transparent, 0, 0);
         this.dividers.setCollisionBetween(1, 2000);
-        this.physics.world.bounds.setTo(256, 0, 768, 2000);
+        this.physics.world.bounds.setTo(256, 0, 768, 5000);
 
         this.pinsGroup = this.add.group('pinGroup');
         let obj = this.map.getObjectLayer('pins');
@@ -140,5 +149,6 @@ export class Level extends Phaser.Scene {
                 this.plinky.body.setDirectControl(true);
             }
         }
+        
     }
 }

@@ -5,7 +5,7 @@ export class Spinner extends Phaser.GameObjects.Sprite {
         scene.physics.add.existing(this);
         this.body.setAllowRotation(true);
         this.body.angularVelocity = 500;
-        this.body.setCircle((this.width/2) * 1.5).setOffset(-4, -4);
+        this.body.setCircle(this.width/2);
         this.body.setAllowGravity(false);
         this.body.setImmovable(true);
     }
