@@ -177,7 +177,7 @@
         {
          "draworder":"topdown",
          "id":10,
-         "name":"Object Layer 3",
+         "name":"pins",
          "objects":[
                 {
                  "gid":770,
