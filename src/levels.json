@@ -1,0 +1,52 @@
+[
+    {
+        "levelmap": "level1",
+        "targetScore": 500,
+        "balls": 5
+    },
+        {
+        "levelmap": "level2",
+        "targetScore": 1250,
+        "balls": 5
+    },
+    {
+        "levelmap": "level3",
+        "targetScore": 2500,
+        "balls": 7
+    },
+    {
+        "levelmap": "level4",
+        "targetScore": 1750,
+        "balls": 5
+    },
+    {
+        "levelmap": "level5",
+        "targetScore": 3000,
+        "balls": 10
+    },
+    {
+        "levelmap": "level6",
+        "targetScore": 0,
+        "balls": 5
+    },
+    {
+        "levelmap": "level7",
+        "targetScore": 0,
+        "balls": 5
+    },
+    {
+        "levelmap": "level8",
+        "targetScore": 0,
+        "balls": 5
+    },
+    {
+        "levelmap": "level9",
+        "targetScore": 0,
+        "balls": 5
+    },
+    {
+        "levelmap": "level10",
+        "targetScore": 0,
+        "balls": 5
+    }
+]

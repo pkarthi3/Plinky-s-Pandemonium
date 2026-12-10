@@ -1,4 +1,7 @@
 import { Start } from './scenes/Start.js';
+import { Level } from './levels/BaseLevel.js';
+import { LevelUI } from './levels/levelUI.js';
+import { Menu } from './Menu.js';
 
 const config = {
     type: Phaser.AUTO,
@@ -6,11 +9,11 @@ const config = {
     description: '',
     parent: 'game-container',
     width: 1280,
-    height: 720,
+    height: 1024,
     backgroundColor: '#000000',
-    pixelArt: false,
+    pixelArt: true,
     scene: [
-        Start
+        Menu, Level, LevelUI
     ],
     physics: {
         default: 'arcade',
