@@ -25,14 +25,16 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         // Score Variables
 
         // Input Declarations
-        this.pointer = this.scene.input.activePointer;
-        
+
+        this.pointer;
+        this.scene.time.delayedCall(1000, () => {this.pointer = this.scene.input.activePointer});
         // Particle Generation
     }
 
 
     // Lets the player move the ball with their mouse and drop it by clicking LMB.
     dropBall() {
+        if (!(this.pointer)) return;
         // Ball gets affected by gravity once the player clicks, making it seem like they dropped it.
         if (this.readyToDrop && this.pointer.leftButtonDown() && (this.pointer.x > 256 && this.pointer.x < 1024 )) {
             this.body.setAllowGravity(true);

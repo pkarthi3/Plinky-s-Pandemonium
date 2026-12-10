@@ -12,6 +12,7 @@ export class Menu extends Phaser.Scene {
         this.playButton = this.add.rectangle(620, 950, 750, 200, 0xffffff);
         this.playButton.alpha = 0.1;
         this.playButton.setInteractive();
+        this.registry.set('level', 1);
         this.playButton.on('pointerover', () => {
             this.tweens.add({
                 targets: this.playButton,

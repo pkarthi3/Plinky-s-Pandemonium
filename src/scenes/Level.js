@@ -1,17 +1,31 @@
 import { Plinky } from '../gameobjects/plinky.js';
 import { Enemy } from '../gameobjects/enemy.js';
 
-export class TestLevel extends Phaser.Scene {
+export class Level extends Phaser.Scene {
 
     constructor() {
-        super('TestLevel');
+        super('Level');
     }
     
+    init() {
+        this.level = this.registry.get('level');
+        this.buffs = this.registry.get('buffs');
+        this.debuffs = this.registry.get('debuffs');
+        if (!this.buffs && !this.debuffs) {
+            this.registry.set('buffs', []);
+            this.registry.set('debuffs', []);
+        }
+    }
+
     preload() {
         // Tileset map preloads.
         this.load.image('tilemap', 'assets/resized_tp.png');
-        //this.load.tilemapTiledJSON('levelMap', 'assets/levels/testLevel.tmj');
-        this.load.tilemapTiledJSON('levelMap', 'assets/levels/level 2.tmj');
+        this.load.json('levels', 'assets/levels.json');
+        this.load.tilemapTiledJSON('level1', 'assets/levels/level 1.tmj');
+        this.load.tilemapTiledJSON('level2', 'assets/levels/level 2.tmj');
+        this.load.tilemapTiledJSON('level3', 'assets/levels/level 3.tmj');
+        this.load.tilemapTiledJSON('level4', 'assets/levels/level 4.tmj');
+        this.load.tilemapTiledJSON('level5', 'assets/levels/level 5.tmj');
 
         // Entity sprite preloads.
         this.load.image('plinky', 'assets/entities/plinky.png');
@@ -45,10 +59,12 @@ export class TestLevel extends Phaser.Scene {
         this.lastTime = 0;
         this.physics.world.TILE_BIAS = 32;
         this.physics.world.setBounds(256, 0, 768, 1024 + 128);
-        console.log(typeof this.buffs);
+
+        this.levels = this.cache.json.get('levels');
+
 
         // Creating map.
-        this.map = this.add.tilemap('levelMap');
+        this.map = this.add.tilemap(this.levels[this.level - 1].levelmap);
         var tileset = this.map.addTilesetImage('resized_tp', 'tilemap');
         this.map.createLayer("Background", tileset, 32 * 8, 0).setTint(0x2b2b2b);
 
@@ -57,15 +73,15 @@ export class TestLevel extends Phaser.Scene {
         this.buffs = this.registry.get('buffs');
         this.debuffs = this.registry.get('debuffs');
 
-
+    
         // Adding UI.
-        this.scene.launch('LevelUI', {level: 'testLevel'});
+        this.scene.launch('LevelUI', {levelKey: 'Level'});
 
         // Adding player.
-        this.player = new Plinky(this, 430, 40, 2, 'plinky', 0);
-        this.playerGroup = this.add.group("circlePlatformGroup").add(this.player);
+        this.player = new Plinky(this, 430, 40, this.levels[this.level - 1].balls, 'plinky');
+        this.playerGroup = this.add.group("playerGroup").add(this.player);
         this.collectedThisTurn = 0;
-        this.scoreThreshold = 1000;
+        this.scoreThreshold = this.levels[this.level - 1].targetScore;
 
 
         // Item variables.
@@ -358,7 +374,6 @@ export class TestLevel extends Phaser.Scene {
             }
 
             this.scene.stop();
-            this.scene.start
         } else {
             this.scene.stop();
             this.scene.start('ItemsManager', {dddOn: this.dddOn});

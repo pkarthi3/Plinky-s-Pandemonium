@@ -1,6 +1,7 @@
-import { TestLevel } from './scenes/testLevel.js';
+import { Level } from './scenes/Level.js';
 import { LevelUI } from './scenes/levelUI.js';
 import { ItemsManager } from './scenes/itemsManager.js';
+import { Menu } from './scenes/menu.js';
 
 const config = {
     type: Phaser.AUTO,
@@ -12,7 +13,7 @@ const config = {
     backgroundColor: '#000000',
     pixelArt: true,
     scene: [
-        ItemsManager, TestLevel, LevelUI
+        Menu, ItemsManager, Level, LevelUI
     ],
     physics: {
         default: 'arcade',

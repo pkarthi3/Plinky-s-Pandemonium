@@ -1,0 +1,22 @@
+[
+    {
+        "levelmap": "level1",
+        "targetScore": 800,
+        "balls": 5
+    },
+        {
+        "levelmap": "level2",
+        "targetScore": 1000,
+        "balls": 5
+    },
+    {
+        "levelmap": "level3",
+        "targetScore": 1500,
+        "balls": 7
+    },
+    {
+        "levelmap": "level4",
+        "targetScore": 2000,
+        "balls": 5
+    }
+]

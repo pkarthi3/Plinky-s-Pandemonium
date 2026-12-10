@@ -84,9 +84,8 @@ export class ItemsManager extends Phaser.Scene {
         this.buffChoices = [];
         this.debuffChoices = [];
 
-        console.log(this.debuffs);
-        console.log(typeof this.buffs);
-        this.scene.start(this.scene.start('TestLevel'), {LevelKey: this.levelKey + 1, buffs: this.currentBuffs, debuffs: this.currentDebuffs, buffsLeft: this.buffsLeft, debuffsLeft: this.debuffsLeft});
+        this.registry.inc('level', 1);
+        this.scene.start(this.scene.start('Level'));
         this.scene.stop();
     }
 
