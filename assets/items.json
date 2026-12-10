@@ -15,11 +15,11 @@
         },
         "3": {
             "name": "Double Time",
-            "description": "Periodically, the collectible points will change in a state that grants 2x their value when collected."
+            "description": "Periodically, the collectible points will \nchange in a state that grants 2x their value when collected."
         },
         "4": {
             "name": "Tough Guy",
-            "description": "Balls will withstand one hit from a hazard and gain brief invincibility."
+            "description": "Balls will withstand one hit from a hazard \nand gain brief invincibility."
         },
         "5": {
             "name": "Lucky Landings",
@@ -27,7 +27,7 @@
         },
         "6": {
             "name": "Second Chance",
-            "description": "If a player fails a level, they will be given a second chance. Consumed on use."
+            "description": "If you fail a level, you will be \nrevived. Consumed on use."
         },
         "7": {
             "name": "Don't Deal with the Devil",
@@ -48,7 +48,7 @@
 
         "0": {
             "name": "Deprecate",
-            "description": "Points will lose their value over time. Resets every ball drop."
+            "description": "Points will lose their value over time.\nResets every ball drop."
         },
         "1": {
             "name": "Economic Crisis",
