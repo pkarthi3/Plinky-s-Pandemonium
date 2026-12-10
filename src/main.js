@@ -2,6 +2,7 @@ import { Start } from './scenes/Start.js';
 import { Level } from './levels/BaseLevel.js';
 import { LevelUI } from './levels/levelUI.js';
 import { Menu } from './Menu.js';
+import { Victory, GameOver } from './Endings.js';
 
 const config = {
     type: Phaser.AUTO,
@@ -13,7 +14,7 @@ const config = {
     backgroundColor: '#000000',
     pixelArt: true,
     scene: [
-        Menu, Level, LevelUI
+        Menu, Level, LevelUI, Victory, GameOver
     ],
     physics: {
         default: 'arcade',

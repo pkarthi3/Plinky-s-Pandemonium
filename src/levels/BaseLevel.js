@@ -14,6 +14,7 @@ export class Level extends Phaser.Scene {
             this.registry.set('buffs', []);
             this.registry.set('debuffs', []);
         }
+        this.registry.set('total_score', 0);
     }
     preload(){
         this.load.image('tilemap', 'assets/resized_tp.png');
@@ -138,6 +139,7 @@ export class Level extends Phaser.Scene {
         this.physics.world.overlap(this.plinky, this.collectibleGroup, (p, c) => {
             c.destroy(true); 
             p.score += c.value;
+            this.registry.set('total_score', this.registry.total_score + c.value);
             if (c.type == 'heart') {
                 this.ballsLeft++;
             }
@@ -147,6 +149,20 @@ export class Level extends Phaser.Scene {
                 this.plinky.x = 640;
                 this.plinky.y = 50;
                 this.plinky.body.setDirectControl(true);
+            }
+            else {
+                if (this.plinky.score >= this.targetScore) {
+                    if (this.level < 4){
+                        this.registry.set('level', this.level + 1);
+                        //go to item selection screen
+                    }
+                    else {
+                        this.scene.start('Victory');
+                    }
+                }
+                else {
+                    this.scene.start('GameOver');
+                }
             }
         }
         
