@@ -1,6 +1,6 @@
 export class Plinky extends Phaser.GameObjects.Sprite {
 
-    constructor (scene, x, y, ballCount, texture, frame, buffs, debuffs) {
+    constructor (scene, x, y, ballCount, texture, frame) {
 
         // Initialization
         super(scene, x, y, texture, frame);
@@ -40,25 +40,43 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         }
         // Sets boundaries to the player's movement.
         if (this.readyToDrop && (this.pointer.x > 256 + this.spriteSize && this.pointer.x < 1024 - this.spriteSize)) {
-            this.x = this.pointer.x
+            this.x = this.pointer.x;
         }
     }
 
-    reloadBall() {
-        this.body.stop().setAllowGravity(false);
-        this.scene.deathZoneCollider.active = false;
-        this.scene.spikeCollider.active = false;
-        this.scene.time.delayedCall(1000, () => {
-            if (this.ballsLeft > 0) {
-                this.ballsLeft--;
-                this.setPosition(this.pointer.x, 40);
-                this.scene.deathZoneCollider.active = true;
+    reloadBall(collectedThisTurn, toughGuyOn, toughGuyUsed) {
+        if (toughGuyOn && !(toughGuyUsed)) {
+            this.scene.toughGuyUsed = true;
+            console.log("d");
+            this.scene.spikeCollider.active = false;
+            this.tint = 0x24b2ff;
+
+            this.scene.time.delayedCall(2000, () => {
+                this.tint = 0xffffff;
                 this.scene.spikeCollider.active = true;
-                this.readyToDrop = true;
-            } else if (this.ballsLeft <= 0) {
-                this.scene.gameOver();
-            }
-    });
+            });
+
+        } else {
+
+            this.score += collectedThisTurn * ((this.scene.lastStandOn && this.ballsLeft == 0) ? 3 : 1);
+            this.scene.collectedThisTurn = 0;
+
+            this.body.stop().setAllowGravity(false);
+            this.scene.deathZoneCollider.active = false;
+            this.scene.spikeCollider.active = false;
+            this.scene.time.delayedCall(1000, () => {
+                if (this.ballsLeft > 0) {
+                    this.ballsLeft--;
+                    this.setPosition(this.pointer.x, 40);
+                    this.scene.deathZoneCollider.active = true;
+                    this.scene.spikeCollider.active = true;
+                    this.scene.toughGuyUsed = false;
+                    this.readyToDrop = true;
+                } else if (this.ballsLeft <= 0) {
+                    this.scene.gameOver();
+                }
+            });
+        }
     }
 
 
@@ -68,6 +86,6 @@ export class Plinky extends Phaser.GameObjects.Sprite {
         if (this.body.velocity.y < 0)
             console.log(this.body.velocity);
         */
-        console.log(this.ballsLeft);
+        //console.log(this.ballsLeft);
     }
 }
